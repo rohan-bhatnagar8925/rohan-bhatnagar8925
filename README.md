@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rohan Bhatnagar
 
-<!--
-**rohan-bhatnagar8925/rohan-bhatnagar8925** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a product owner and business analyst in the financial domain, and I am working towards becoming an **AI Product Owner**.
 
-Here are some ideas to get you started:
+## Why I am here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I want to learn AI by building useful things with it, not only by reading about it. I share the work here so that others can use it, question it and learn from it.
+
+## What I have built
+
+### [CELPIP practice simulator](https://github.com/rohan-bhatnagar8925/celpip-simulator)
+
+Free, timed English-test practice that runs in a browser. I was preparing for the test and could not find quite what I needed, so I set the requirements and built it with Claude, an AI assistant.
+
+- 6 complete mock tests, plus 26 sets of writing and speaking tasks
+- An explanation for every reading and listening answer
+- Free for learning, and not for sale
+
+[Try it](https://rohan-bhatnagar8925.github.io/celpip-simulator/) | [See my portfolio](https://rohan-bhatnagar8925.github.io/)
+
+## What I bring
+
+- Turning a real problem into clear requirements
+- Deciding what matters most, and what can wait
+- Checking that the result really helps the person using it
+
+Feedback is welcome. The best place is the [Issues page](https://github.com/rohan-bhatnagar8925/celpip-simulator/issues) of the project.
